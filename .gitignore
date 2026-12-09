@@ -6,3 +6,5 @@ results/
 node_modules/
 checkpoints/
 outputs/
+.ruff_cache/
+.vscode/

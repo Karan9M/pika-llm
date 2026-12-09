@@ -20,8 +20,15 @@ Optional accessibility: `npm install axe-core`, then append `--axe node_modules/
 
 ```python
 from datasets import load_dataset
-raw = load_dataset('json', data_files='/content/train.jsonl', split='train')
-dataset = raw.map(lambda row: {'text': tokenizer.apply_chat_template(row['messages'], tokenize=False, add_generation_prompt=False)})
+
+raw = load_dataset("json", data_files="/content/train.jsonl", split="train")
+dataset = raw.map(
+    lambda row: {
+        "text": tokenizer.apply_chat_template(
+            row["messages"], tokenize=False, add_generation_prompt=False
+        )
+    }
+)
 ```
 
 Use the notebook's SFT trainer with `dataset`, `dataset_text_field='text'` (in SFTConfig if required), and a small run (e.g. max_steps=10 for smoke test, then 1 epoch with max_steps=-1). Use 2048–4096 context depending on GPU memory; check that full HTML fits, and do not train truncated outputs. If notebook variable names change adapt accordingly. First generate baseline outputs from the base model; repeat on identical unseen prompts after training. Render outputs and compare blind, using separate human scores for visual quality. Save adapter with `model.save_pretrained('Pika-01-4B')` and `tokenizer.save_pretrained('Pika-01-4B')`. Publish only after training succeeds and review dataset/model licenses. Qwen3 base license: Apache 2.0; Apple RLDF assets have research restrictions, don't use in a permissive release without clearance.
