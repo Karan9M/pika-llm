@@ -1,0 +1,1 @@
+Design a specialty tea collection page with three distinct tea listings, prices, steeping information and original simple package artwork. Use a rich plum and cream palette. Return a responsive standalone HTML document with embedded CSS and no remote assets.

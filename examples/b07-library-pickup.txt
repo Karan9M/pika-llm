@@ -1,0 +1,1 @@
+Design a mobile-first library collection pass screen with a prominent desk 03 summary, three functional native checklist items and a disclosure for details. Brand: Stack. Use a cool indigo visual direction. Return a complete responsive standalone HTML document with embedded CSS and no remote assets or scripts. Clearly identify any sample data or unavailable functionality.

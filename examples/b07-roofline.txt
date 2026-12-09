@@ -1,0 +1,1 @@
+Create a canopy studio product landing page with a cross-section sketch and practical specification sections. Brand: Roofline. Use a cool indigo visual direction. Return a complete responsive standalone HTML document with embedded CSS and no remote assets or scripts. Clearly identify any sample data or unavailable functionality.

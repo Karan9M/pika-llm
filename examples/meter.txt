@@ -1,0 +1,1 @@
+Design a household water usage overview with an accessible seven-day chart, current total, target and explanation of sample data. Use a teal and white utility visual system. Return a responsive standalone HTML document with embedded CSS and no remote assets.

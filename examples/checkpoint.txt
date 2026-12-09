@@ -1,0 +1,1 @@
+Design a compact offline recovery screen for a field survey app. Explain what is saved locally in the example, show recovery steps and avoid pretending a network retry works. Return a responsive standalone HTML document with embedded CSS and no remote assets.

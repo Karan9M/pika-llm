@@ -1,0 +1,1 @@
+Design an operations dashboard for retail operations. Include returns received, a review notice, and four records with return, reason and state. Brand: Stockroom. Use a monochrome visual direction. Return a complete responsive standalone HTML document with embedded CSS and no remote assets or scripts. Clearly identify any sample data or unavailable functionality.

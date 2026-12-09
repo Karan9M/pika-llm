@@ -1,0 +1,1 @@
+Design an employee availability form for a fictional bakery, with clear day checkboxes, shift selection, helpful notes and an explicitly disabled preview submission. Warm neutral but utilitarian layout. Return a responsive standalone HTML document with embedded CSS and no remote assets.

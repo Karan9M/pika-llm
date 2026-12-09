@@ -1,0 +1,1 @@
+Design a practical workshop machine maintenance dashboard with status, scheduled work and explicit safety status. Use a high-contrast industrial design with red accents. Return a responsive standalone HTML document with embedded CSS and no remote assets.

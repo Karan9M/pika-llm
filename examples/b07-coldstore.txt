@@ -1,0 +1,1 @@
+Design an operations dashboard for warehouse refrigeration. Include temperature checks, a review notice, and four records with room, temperature and status. Brand: Coldstore. Use a cool indigo visual direction. Return a complete responsive standalone HTML document with embedded CSS and no remote assets or scripts. Clearly identify any sample data or unavailable functionality.

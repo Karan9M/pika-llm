@@ -1,0 +1,234 @@
+{
+  "dataset_sha256": "db93582a8d76e7000ca0c35adda5c5ff290f0df48292a9ee82d440082f7c8b7f",
+  "benchmark_sha256": "bf8081ceacd27a4cbf1d4155c417d16eb51b9cfcb454dc69ebcf84ddf993919e",
+  "training_examples": 100,
+  "benchmark_prompts": 12,
+  "static_checks": {
+    "json_valid": 100,
+    "role_sequence_valid": 100,
+    "unique_prompts": 100,
+    "unique_html": 100,
+    "doctype_and_closing_html": 100,
+    "mojibake_patterns_detected": 0,
+    "missing_title": 0,
+    "missing_main": 0,
+    "missing_h1": 0,
+    "missing_viewport": 0,
+    "remote_http_references_excluding_svg_namespace": 0,
+    "script_elements": 0,
+    "inline_event_handlers": 0,
+    "duplicate_ids": 0,
+    "missing_internal_anchor_targets": 0
+  },
+  "layout_analysis": {
+    "method": "Identical ordered body tag/class signatures excluding common SVG drawing tags; not visual similarity.",
+    "distinct_signatures": 68,
+    "shared_signature_groups": [
+      {
+        "rows_1_based": [
+          1,
+          59,
+          89,
+          94,
+          96
+        ],
+        "titles": [
+          "Bench School | Reserve a workshop seat",
+          "Open Shelf | Library card application",
+          "Toolshare | Request an equipment loan",
+          "Pawline | Request a wellness visit",
+          "Form & Field | Project enquiry"
+        ]
+      },
+      {
+        "rows_1_based": [
+          2,
+          30,
+          43,
+          49,
+          92
+        ],
+        "titles": [
+          "Waterworks | Tank levels",
+          "Stockroom | Returns overview",
+          "Typequeue | Print queue",
+          "Coldstore | Cold-room overview",
+          "Fielddesk | Inspection log"
+        ]
+      },
+      {
+        "rows_1_based": [
+          4,
+          9,
+          23,
+          61,
+          62
+        ],
+        "titles": [
+          "Kitchen Margin | The useful leftover",
+          "Plot Letters | A small garden in winter",
+          "Listening Room | A quieter way to listen",
+          "Material Notes | A surface worth repairing",
+          "Street Notes | Where the city cools down"
+        ]
+      },
+      {
+        "rows_1_based": [
+          12,
+          55,
+          56,
+          66,
+          77
+        ],
+        "titles": [
+          "At Hand | Desktop objects",
+          "Clear Form | Glass studies",
+          "Joint | Tile patterns",
+          "Turn & Pull | Hardware collection",
+          "Sheet Supply | Paper stocks"
+        ]
+      },
+      {
+        "rows_1_based": [
+          20,
+          45,
+          70,
+          93,
+          95
+        ],
+        "titles": [
+          "Tessera | Make space for play.",
+          "Grainlab | Better flour begins here.",
+          "Inkworks | Print that leaves a mark.",
+          "Glasshouse | A room for every season.",
+          "Roofline | Shade, by design."
+        ]
+      },
+      {
+        "rows_1_based": [
+          21,
+          31,
+          50,
+          82,
+          99
+        ],
+        "titles": [
+          "Mend Day | Repair clinic program",
+          "Table Together | Community meal service",
+          "Open Studio | Studio access hours",
+          "Lanehouse | Pool lane schedule",
+          "Room 12 | Talks and demonstrations"
+        ]
+      },
+      {
+        "rows_1_based": [
+          22,
+          42,
+          63,
+          83,
+          86
+        ],
+        "titles": [
+          "Washroom | Your laundry slot",
+          "Stack | Ready for pickup",
+          "Classpack | Pack for the workshop",
+          "Daylog | Evening care",
+          "Cyclecare | Before your ride"
+        ]
+      },
+      {
+        "rows_1_based": [
+          28,
+          40,
+          41,
+          44,
+          98
+        ],
+        "titles": [
+          "Till | Review your payment",
+          "Archive Desk | Your export is ready",
+          "Field Sync | Two versions need review",
+          "Proof Desk | This file needs a change",
+          "Schedule Room | Review a changed time"
+        ]
+      }
+    ],
+    "repeated_prototype_footer_examples": 40
+  },
+  "benchmark_overlap": {
+    "exact_prompt_matches": 0,
+    "benchmark_brands_in_training_page_titles": 0,
+    "method": "Word/unigram-bigram TF-IDF cosine similarity on briefs after excluding repeated output instructions; not exhaustive semantic leakage detection.",
+    "nearest_training_briefs": [
+      {
+        "benchmark_id": "pikabench-dev-001",
+        "training_row": 19,
+        "similarity": 0.0715
+      },
+      {
+        "benchmark_id": "pikabench-dev-002",
+        "training_row": 65,
+        "similarity": 0.0926
+      },
+      {
+        "benchmark_id": "pikabench-dev-003",
+        "training_row": 30,
+        "similarity": 0.0904
+      },
+      {
+        "benchmark_id": "pikabench-dev-004",
+        "training_row": 6,
+        "similarity": 0.0438
+      },
+      {
+        "benchmark_id": "pikabench-dev-005",
+        "training_row": 78,
+        "similarity": 0.1113
+      },
+      {
+        "benchmark_id": "pikabench-dev-006",
+        "training_row": 100,
+        "similarity": 0.0516
+      },
+      {
+        "benchmark_id": "pikabench-dev-007",
+        "training_row": 86,
+        "similarity": 0.0741
+      },
+      {
+        "benchmark_id": "pikabench-dev-008",
+        "training_row": 3,
+        "similarity": 0.0799
+      },
+      {
+        "benchmark_id": "pikabench-dev-009",
+        "training_row": 48,
+        "similarity": 0.0551
+      },
+      {
+        "benchmark_id": "pikabench-dev-010",
+        "training_row": 88,
+        "similarity": 0.0636
+      },
+      {
+        "benchmark_id": "pikabench-dev-011",
+        "training_row": 33,
+        "similarity": 0.0882
+      },
+      {
+        "benchmark_id": "pikabench-dev-012",
+        "training_row": 31,
+        "similarity": 0.0471
+      }
+    ]
+  },
+  "limitations": [
+    "No fresh browser render or exhaustive visual review in this audit.",
+    "Exact model token counts not verified; check in Colab before training.",
+    "Structural repetition may bias learning; do not randomly split related template variants across training and validation.",
+    "Static prototypes do not demonstrate backend or advanced animation functionality.",
+    "Expert-source knowledge approval remains pending and was not established by this audit.",
+    "Development benchmark is public and should not be presented as an independent final test set."
+  ],
+  "recommendation": "Suitable for a controlled experimental SFT run after checking token lengths. No claim of superior design taste. Use the same decoding settings for base and fine-tuned models."
+}

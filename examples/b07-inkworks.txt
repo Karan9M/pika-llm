@@ -1,0 +1,1 @@
+Design a print workshop landing page showing a three-color poster illustration, services and file preparation. Brand: Inkworks. Use a dark teal and mint visual direction. Return a complete responsive standalone HTML document with embedded CSS and no remote assets or scripts. Clearly identify any sample data or unavailable functionality.

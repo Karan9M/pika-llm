@@ -1,0 +1,1 @@
+Design a mobile parcel collection pass with locker location, sample pickup code, expiry and step-by-step instructions. Use a practical bright orange accent. Return a responsive standalone HTML document with embedded CSS and no remote assets.
