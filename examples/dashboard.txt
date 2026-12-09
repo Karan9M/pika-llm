@@ -1,0 +1,1 @@
+Design a compact inventory dashboard for a neighborhood bookstore. Show stock counts, low stock, and a realistic inventory table. Use restrained green and cream, readable data hierarchy, and mobile support.
