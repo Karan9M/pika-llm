@@ -11,8 +11,8 @@ for f in sorted((root / "examples").glob("*.html")):
         {
             "messages": [
                 {"role": "system", "content": system},
-                {"role": "user", "content": prompt.read_text().strip()},
-                {"role": "assistant", "content": f.read_text().strip()},
+                {"role": "user", "content": prompt.read_text(encoding="utf-8").strip()},
+                {"role": "assistant", "content": f.read_text(encoding="utf-8").strip()},
             ]
         }
     )

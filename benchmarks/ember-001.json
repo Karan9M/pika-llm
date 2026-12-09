@@ -1,0 +1,20 @@
+{
+    "id": "ember-001",
+    "category": "landing_page",
+    "training_examples": 3,
+    "training_steps": 3,
+    "base_model": {
+        "name": "Qwen3-4B-Instruct-2507",
+        "technical_score": 87,
+        "external_assets": 1
+    },
+    "fine_tuned_model": {
+        "name": "Pika-01-4B",
+        "technical_score": 95,
+        "external_assets": 3
+    },
+    "technical_score_delta": 8,
+    "aesthetic_winner": null,
+    "conclusion": "Technical improvement on one prompt. No clear aesthetic improvement. Both models violated the no-external-dependencies constraint.",
+    "dataset_encoding": "Suspected encoding corruption during initial training. Corrected dataset pending retraining."
+}
